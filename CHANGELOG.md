@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.29.0](https://github.com/sicap-pro/SICAP.ai/compare/sicap-v0.28.0...sicap-v0.29.0) (2026-12-05)
+
+
+### Features
+
+* **mcp:** give an account its own MCP credit allowance ([aa7e384](https://github.com/sicap-pro/SICAP.ai/commit/aa7e38424fb28bad986cfa58f7086680555e757b))
+* **mcp:** give an account its own MCP credit allowance ([a9c4a60](https://github.com/sicap-pro/SICAP.ai/commit/a9c4a609d5d2aad888d66f337fd2623ae19e9a95))
+
 ## [0.28.0](https://github.com/sicap-pro/SICAP.ai/compare/sicap-v0.27.0...sicap-v0.28.0) (2026-12-03)
 
 
